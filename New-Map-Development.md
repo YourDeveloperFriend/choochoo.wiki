@@ -6,7 +6,7 @@ We welcome contributions to creating new maps. There is a bit of boilerplate nee
 ts-node ./src/scripts/create_map.ts -n "New England" -min 2 -max 2
 ```
 
-## Grid
+# Grid
 
 Build the grid using factory methods and constants from the factory.ts file. All grids are built using an array of arrays, where the first array refers to the first column in the map. Use `startsLowerGrid` if the first column starts lower than the second column. The entire engine is built using [Axial Coordinates](https://www.redblobgames.com/grids/hexagons/) using flat-tops, meaning that maps that are oriented with pointy-tops are configured and built using flat-tops, then rotated before being rendered to the end user. You can configure the rotation in the MapSettings file.
 
