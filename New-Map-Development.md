@@ -1,5 +1,3 @@
-# New Map Development
-
 We welcome contributions to creating new maps. There is a bit of boilerplate needed to support new maps, so I created a script that should set all of that boilerplate up. Run the following command to create a new map:
 
 ```
